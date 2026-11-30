@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SARL SARHYD - Bâtiment, travaux publics, hydraulique et pompage à Alger.">
+<title>SARL SARHYD | Bâtiment et Travaux Publics</title>
+<style>
+:root{--navy:#102b46;--blue:#087eb5;--orange:#f2a52b;--light:#f3f7fa;--ink:#233648}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:var(--ink);line-height:1.6}
+header{background:var(--navy);color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:25px;font-weight:800;letter-spacing:1px}
+.logo span{color:var(--orange)}
+nav a{color:white;text-decoration:none;margin:0 9px;font-size:14px}
+.hero{background:linear-gradient(120deg,#102b46,#087eb5);color:white;padding:90px 8%;min-height:390px}
+.hero h1{font-size:clamp(32px,5vw,52px);max-width:760px;line-height:1.15;margin:0 0 20px}
+.hero p{font-size:18px;max-width:650px}
+.btn{display:inline-block;background:var(--orange);color:#172d40;padding:13px 22px;border-radius:5px;text-decoration:none;font-weight:bold;margin-top:15px}
+section{padding:65px 8%}
+h2{color:var(--navy);font-size:30px;margin-top:0}
+.intro{max-width:850px}
+.services{background:var(--light)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:white;padding:23px;border-radius:8px;border:1px solid #e3eaf0}
+.card h3{color:var(--blue);margin-top:0}
+.card p{margin-bottom:0;font-size:15px}
+.contact{background:var(--navy);color:white}
+.contact h2{color:white}
+.contact a{color:#ffd27d}
+form{max-width:760px;background:white;color:var(--ink);padding:25px;border-radius:8px}
+label{display:block;font-weight:bold;margin:13px 0 5px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #ccd5de;border-radius:5px;font:inherit}
+textarea{min-height:120px}
+button{background:var(--blue);color:white;border:0;border-radius:5px;padding:14px 22px;font-size:16px;font-weight:bold;margin-top:18px;cursor:pointer}
+.note{font-size:13px;color:#526575}
+footer{background:#091e32;color:white;text-align:center;padding:22px;font-size:14px}
+@media(max-width:650px){header{padding:16px 5%}nav{width:100%}nav a{display:inline-block;margin:5px 8px 5px 0}.hero{padding:65px 6%}section{padding:48px 6%}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">SARL <span>SARHYD</span></div>
+<nav>
+<a href="#accueil">Accueil</a>
+<a href="#entreprise">Entreprise</a>
+<a href="#services">Services</a>
+<a href="#devis">Demande de devis</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+<main>
+<section class="hero" id="accueil">
+<h1>Des solutions fiables pour vos projets de construction et d'hydraulique</h1>
+<p>SARL SARHYD vous accompagne dans vos travaux de bâtiment, travaux publics, hydraulique, pompage, assainissement et rénovation.</p>
+<a class="btn" href="#devis">Demander un devis</a>
+</section>
+<section id="entreprise">
+<div class="intro">
+<h2>Bienvenue chez SARL SARHYD</h2>
+<p>SARL SARHYD est une entreprise spécialisée dans les travaux de bâtiment et travaux publics, les réseaux hydrauliques, le pompage et la rénovation. Nous accompagnons les clients particuliers, professionnels et organismes dans leurs projets, avec une attention particulière à la qualité d'exécution, au respect des besoins et au suivi des travaux.</p>
+</div>
+</section>
+<section class="services" id="services">
+<h2>Nos domaines d'intervention</h2>
+<div class="cards">
+<article class="card"><h3>Bâtiment et travaux publics</h3><p>Travaux de construction, aménagement et interventions sur ouvrages et infrastructures.</p></article>
+<article class="card"><h3>Rénovation tous corps d'état</h3><p>Rénovation d'appartements, villas, locaux commerciaux et bâtiments.</p></article>
+<article class="card"><h3>Hydraulique et pompage</h3><p>Équipements de pompage, installations hydrauliques et solutions techniques adaptées.</p></article>
+<article class="card"><h3>Assainissement et réseaux PEHD</h3><p>Réalisation et raccordement de réseaux, conduites et travaux d'assainissement.</p></article>
+<article class="card"><h3>Skid anti-inondation</h3><p>Solutions de pompage et équipements destinés à la protection contre les inondations.</p></article>
+<article class="card"><h3>Étanchéité</h3><p>Étanchéité des terrasses, toitures, sous-sols et ouvrages.</p></article>
+<article class="card"><h3>Plomberie et électricité</h3><p>Installation, rénovation et maintenance des réseaux et équipements.</p></article>
+<article class="card"><h3>Peinture et revêtements</h3><p>Peinture, carrelage, faïence et revêtements de sols et murs.</p></article>
+<article class="card"><h3>Chauffage et climatisation</h3><p>Installation et entretien des systèmes de chauffage central et climatisation.</p></article>
+<article class="card"><h3>Menuiserie et aménagement</h3><p>Menuiserie aluminium et bois, cloisons BA13 et aménagement intérieur.</p></article>
+<article class="card"><h3>Maintenance et entretien</h3><p>Entretien et interventions techniques sur installations et équipements.</p></article>
+</div>
+</section>
+<section id="devis">
+<h2>Demande de devis</h2>
+<p>Décrivez votre besoin. Notre équipe pourra vous recontacter pour étudier votre demande.</p>
+<form id="quoteForm">
+<label for="name">Nom et prénom *</label>
+<input id="name" required>
+<label for="company">Société</label>
+<input id="company">
+<label for="phone">Téléphone *</label>
+<input id="phone" type="tel" required>
+<label for="email">Adresse e-mail</label>
+<input id="email" type="email">
+<label for="service">Type de travaux *</label>
+<select id="service" required>
+<option value="">Choisir un service</option>
+<option>Bâtiment et travaux publics</option>
+<option>Rénovation</option>
+<option>Hydraulique et pompage</option>
+<option>Assainissement et réseaux PEHD</option>
+<option>Skid anti-inondation</option>
+<option>Étanchéité</option>
+<option>Plomberie et électricité</option>
+<option>Autre demande</option>
+</select>
+<label for="property">Type de bien</label>
+<select id="property">
+<option>Appartement</option>
+<option>Villa</option>
+<option>Local commercial</option>
+<option>Bâtiment</option>
+<option>Infrastructure / ouvrage</option>
+<option>Autre</option>
+</select>
+<label for="surface">Surface approximative (m²)</label>
+<input id="surface" type="number" min="0">
+<label for="location">Wilaya, commune et adresse du projet *</label>
+<input id="location" required>
+<label for="description">Description des travaux *</label>
+<textarea id="description" required></textarea>
+<label><input type="checkbox" id="consent" required style="width:auto"> J'accepte d'être contacté au sujet de ma demande.</label>
+<button type="submit">Envoyer ma demande par WhatsApp</button>
+<p class="note">L'envoi ouvre WhatsApp avec le récapitulatif de votre demande. L'envoi automatique des pièces jointes et la réception directe par e-mail seront configurés dans une prochaine étape.</p>
+</form>
+</section>
+<section class="contact" id="contact">
+<h2>Contactez-nous</h2>
+<p><strong>Adresse :</strong> 03, rue du Futur, Oued Romane, El Achour, Alger</p>
+<p><strong>Téléphone :</strong> <a href="tel:+213540858797">0540 85 87 97</a></p>
+<p><strong>WhatsApp :</strong> <a href="https://wa.me/213770971729">0770 97 17 29</a></p>
+<p><strong>E-mail :</strong> <a href="mailto:sarlsarhyd@gmail.com">sarlsarhyd@gmail.com</a></p>
+</section>
+</main>
+<footer>© 2026 SARL SARHYD — Tous droits réservés.</footer>
+<script>
+document.getElementById("quoteForm").addEventListener("submit",function(e){
+e.preventDefault();
+const fields=[["Nom","name"],["Société","company"],["Téléphone","phone"],["E-mail","email"],["Service","service"],["Type de bien","property"],["Surface (m²)","surface"],["Localisation","location"],["Description","description"]];
+let message="Bonjour SARL SARHYD, je souhaite demander un devis :\n\n";
+fields.forEach(([label,id])=>{
+const value=document.getElementById(id).value.trim();
+if(value) message+=label+" : "+value+"\n";
+});
+window.open("https://wa.me/213770971729?text="+encodeURIComponent(message),"_blank");
+});
+</script>
+</body>
+</html>
